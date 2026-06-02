@@ -1,0 +1,1 @@
+{"filter": {"and": [{"or": [{"property": "Entita erogante", "select": {"equals": "Horizon"}}, {"property": "Entita erogante", "select": {"equals": "Entrambe"}}]}, {"or": [{"property": "Pubblica sul sito", "checkbox": {"equals": true}}, {"property": "WP Post ID (ES)", "number": {"is_not_empty": true}}]}]}, "page_size": 100}

@@ -1,0 +1,1 @@
+={{ JSON.stringify({ properties: Object.assign({ 'WP Post ID (ES)': { number: $json.id }, 'Esito sync': { select: { name: 'OK' } }, 'Ultimo sync sito': { date: { start: $now.toISO() } } }, ($json.featured_media && $json.featured_media > 0) ? { 'WP Media ID (ES)': { number: $json.featured_media } } : {}) }) }}
