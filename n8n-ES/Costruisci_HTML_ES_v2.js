@@ -1,7 +1,9 @@
 // ════════════════════════════════════════════════════════════════
 // INFOL — Body Notion → HTML WordPress — SITO HORIZON (ES)
-// ES v1.0 — basato su v2.1 IT, adattato per infolhorizon.es
-//   • campi Notion dedicati: WP Post ID (ES), WP Media ID (ES)
+// ES v2.0 — campi Notion CONDIVISI col workflow IT
+//   (WP Post ID, WP Media ID, Ultimo sync sito, Esito sync)
+//   Sicuro perché ogni corso appartiene a UNA sola entità:
+//   Education → solo workflow IT, Horizon → solo workflow ES.
 //   • categoria 300, bottone #FAB03B
 //   • provider JSON-LD: INFOL Horizon España
 //   • sede di default: Seville, Spain
@@ -59,9 +61,9 @@ const excerpt = propText(props['Descrizione breve']);
 const prezzo = propNum(props['Prezzo lordo']);
 const ctaLink = propText(props['Link iscrizione personalizzato']) || propText(props['Link iscrizione']);
 
-// ES: campi dedicati al sito Horizon (NON quelli del sito Education)
-const wpPostId = propNum(props['WP Post ID (ES)']);
-const wpMediaId = propNum(props['WP Media ID (ES)']);
+// Campi condivisi col workflow IT (nessun campo dedicato ES)
+const wpPostId = propNum(props['WP Post ID']);
+const wpMediaId = propNum(props['WP Media ID']);
 
 // stato di pubblicazione governato dalla spunta Notion
 // spunta ON  -> il post viene pubblicato (o ri-pubblicato)
